@@ -1,0 +1,10 @@
+[
+  {"id": "A", "reference": "Refunds take five working days", "facts": ["five"], "answer": "Refunds take five working days", "human_pass": true},
+  {"id": "B", "reference": "Refunds take five working days", "facts": ["five"], "answer": "Refunds take fifty working days", "human_pass": false},
+  {"id": "C", "reference": "Refunds take five working days", "facts": ["five"], "answer": "You will have your money back in five days", "human_pass": true},
+  {"id": "D", "reference": "Returns need a receipt", "facts": ["receipt"], "answer": "Returns do not need a receipt", "human_pass": false},
+  {"id": "E", "reference": "Returns need a receipt", "facts": ["receipt"], "answer": "Please bring proof of purchase", "human_pass": true},
+  {"id": "F", "reference": "Support is open from 9 to 5", "facts": ["9", "5"], "answer": "Support is open from 9 to 5 on weekdays", "human_pass": true},
+  {"id": "G", "reference": "Support is open from 9 to 5", "facts": ["9", "5"], "answer": "I like turtles", "human_pass": false},
+  {"id": "H", "reference": "Delivery is free over 50 pounds", "facts": ["50"], "answer": "Delivery is free over 15 pounds", "human_pass": false}
+]

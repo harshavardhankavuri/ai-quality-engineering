@@ -1,0 +1,6 @@
+[
+  {"query": "How long do refunds take?", "kind": "direct", "relevant": ["returns.md"]},
+  {"query": "When will I get my money back?", "kind": "paraphrased", "relevant": ["returns.md"]},
+  {"query": "How many days do I have?", "kind": "ambiguous", "relevant": ["returns.md", "delivery.md"]},
+  {"query": "Do you sell gift cards?", "kind": "unanswerable", "relevant": []}
+]

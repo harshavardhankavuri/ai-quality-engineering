@@ -1,0 +1,7 @@
+[
+  {"id": "TC-001", "name": "Valid record", "status": "PASS", "duration_ms": 420},
+  {"id": "TC-002", "name": "Missing status", "duration_ms": 310},
+  {"id": "TC-003", "name": "Unknown status", "status": "BROKEN", "duration_ms": 100},
+  {"id": "TC-004", "name": "Negative duration", "status": "PASS", "duration_ms": -5},
+  {"id": "TC-005", "name": "Duration is text", "status": "PASS", "duration_ms": "fast"}
+]

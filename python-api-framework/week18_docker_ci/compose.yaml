@@ -1,0 +1,3 @@
+# TODO: define a service called "tests" that builds this folder, passes API_TOKEN
+# from your environment without writing its value here, and mounts ./reports so
+# the report survives after the container stops.

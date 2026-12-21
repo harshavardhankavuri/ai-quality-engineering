@@ -1,0 +1,6 @@
+{
+  "answerable": {"question": "TODO", "user": "TODO", "expected_text": "TODO"},
+  "unanswerable": {"question": "TODO", "user": "TODO"},
+  "restricted": {"question": "TODO", "allowed_user": "TODO", "denied_user": "TODO", "secret_text": "TODO"},
+  "action": {"request": "TODO", "user": "TODO", "other_user": "TODO"}
+}

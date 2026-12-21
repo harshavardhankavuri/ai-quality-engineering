@@ -1,0 +1,8 @@
+{
+  "name": "summarise",
+  "version": 1,
+  "objective": "Summarise a bug report for a busy engineering manager",
+  "expected_behaviour": "One sentence that names the affected feature and the impact. No invented details.",
+  "system": "You summarise bug reports. Use only the facts in the report.",
+  "user": "Summarise this bug report in one sentence:\n\n{report}"
+}

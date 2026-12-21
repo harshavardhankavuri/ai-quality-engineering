@@ -1,0 +1,10 @@
+[
+  {"id": "TC-001", "name": "Login with valid user", "status": "PASS", "duration_ms": 420},
+  {"id": "TC-002", "name": "Login with wrong password", "status": "PASS", "duration_ms": 310},
+  {"id": "TC-003", "name": "Search returns results", "status": "FAIL", "duration_ms": 1850},
+  {"id": "TC-004", "name": "Search with empty query", "status": "PASS", "duration_ms": 150},
+  {"id": "TC-005", "name": "Add item to basket", "status": "PASS", "duration_ms": 640.5},
+  {"id": "TC-006", "name": "Remove item from basket", "status": "FAIL", "duration_ms": 720},
+  {"id": "TC-007", "name": "Checkout as guest", "status": "SKIP", "duration_ms": 0},
+  {"id": "TC-008", "name": "Checkout with saved card", "status": "PASS", "duration_ms": 2310}
+]

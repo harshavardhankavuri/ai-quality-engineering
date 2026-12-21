@@ -1,0 +1,5 @@
+# TODO 1: name the workflow and run it on push and pull_request.
+# TODO 2: give it read-only permission to the repository contents.
+# TODO 3: one job on ubuntu-latest with a timeout: check out, set up Python,
+#         install dependencies, run pytest with --junitxml=reports/results.xml.
+# TODO 4: upload reports/ as an artifact, even when the tests fail.

@@ -1,0 +1,5 @@
+pytest>=9,<10
+
+# Optional, for the live versions. Install only what you use:
+# opentelemetry-sdk
+# langfuse

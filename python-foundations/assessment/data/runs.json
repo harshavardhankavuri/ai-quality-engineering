@@ -1,0 +1,6 @@
+[
+  {"TC-001": "PASS", "TC-002": "PASS", "TC-003": "FAIL", "TC-004": "FAIL", "TC-005": "SKIP"},
+  {"TC-001": "PASS", "TC-002": "FAIL", "TC-003": "FAIL", "TC-004": "PASS", "TC-005": "PASS"},
+  {"TC-001": "PASS", "TC-002": "PASS", "TC-003": "FAIL", "TC-004": "FAIL"},
+  {"TC-001": "PASS", "TC-002": "PASS", "TC-003": "FAIL", "TC-004": "PASS", "TC-006": "FAIL"}
+]

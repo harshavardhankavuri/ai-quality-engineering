@@ -1,0 +1,11 @@
+{
+  "environment": "",
+  "command": "",
+  "mocked": [],
+  "limitations": "",
+  "runs": [
+    {"name": "baseline", "users": 1, "duration_s": 0, "requests": 0, "p95_ms": 0, "error_rate": 0, "cost_per_request": 0, "slowest_trace_id": ""},
+    {"name": "load", "users": 10, "duration_s": 0, "requests": 0, "p95_ms": 0, "error_rate": 0, "cost_per_request": 0, "slowest_trace_id": ""}
+  ],
+  "limits": {"p95_ms": 0, "error_rate": 0, "cost_per_request": 0}
+}

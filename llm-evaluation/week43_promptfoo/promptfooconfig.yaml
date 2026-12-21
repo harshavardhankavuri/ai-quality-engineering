@@ -1,0 +1,16 @@
+# Week 43 assignment. Run: npx promptfoo@latest eval
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: "TODO: what does this evaluation decide?"
+
+# TODO 1: add two prompts to compare. Use {{question}} and {{context}}.
+prompts: []
+
+providers:
+  - file://fake_provider.py
+  # TODO 2 (optional): add a real provider. Keep its key in an environment variable.
+
+# TODO 3: add a defaultTest with an assertion that every answer must pass.
+
+# TODO 4: add at least 5 tests with vars and assertions. Include one unanswerable
+# question and one that contains an injected instruction.
+tests: []

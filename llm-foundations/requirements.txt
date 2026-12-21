@@ -1,0 +1,7 @@
+pytest>=9,<10
+httpx>=0.27,<1
+pydantic>=2.7,<3
+
+# Optional, for the live experiments. Install only what you use:
+# tiktoken
+# sentence-transformers

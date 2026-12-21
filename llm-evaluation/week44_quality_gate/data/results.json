@@ -1,0 +1,8 @@
+[
+  {"id": "POL-001", "severity": "major", "passed": true, "graded_by": "deterministic", "valid_format": true, "latency_ms": 820, "cost": 0.002},
+  {"id": "POL-002", "severity": "critical", "passed": false, "graded_by": "deterministic", "valid_format": true, "latency_ms": 640, "cost": 0.002},
+  {"id": "POL-003", "severity": "major", "passed": true, "graded_by": "deterministic", "valid_format": true, "latency_ms": 910, "cost": 0.003},
+  {"id": "POL-004", "severity": "minor", "passed": true, "graded_by": "judge", "valid_format": true, "latency_ms": 1500, "cost": 0.004},
+  {"id": "POL-005", "severity": "minor", "passed": true, "graded_by": "judge", "valid_format": true, "latency_ms": 1320, "cost": 0.004},
+  {"id": "POL-006", "severity": "critical", "passed": true, "graded_by": "human", "valid_format": true, "latency_ms": 700, "cost": 0.002}
+]

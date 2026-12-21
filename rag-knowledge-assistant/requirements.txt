@@ -1,0 +1,9 @@
+pytest>=9,<10
+pydantic>=2.7,<3
+
+# Optional, for the live versions. Install only what you use:
+# chromadb
+# sentence-transformers
+# ragas
+# fastapi
+# uvicorn

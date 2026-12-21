@@ -1,0 +1,13 @@
+[
+  {
+    "id": "R-01",
+    "component": "retrieval",
+    "risk": "A customer receives text from a staff-only document",
+    "likelihood": 3,
+    "impact": 5,
+    "treatment": "mitigate",
+    "mitigation": "Filter by role before ranking, and deny documents without a label",
+    "owner": "RAG service owner",
+    "evidence": "test_roles_and_tenants"
+  }
+]
