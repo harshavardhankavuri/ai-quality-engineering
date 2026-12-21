@@ -5,7 +5,7 @@ Mark a week done only when its deliverable and definition of done are met.
 | Week | Topic | Done | Checks passing | Hours | Confidence (1 to 5) | Evidence |
 |---|---|---|---|---|---|---|
 | 01 | Environment, editor and first program | Yes |6/6 |2.5 |4 | [notes](week01_environment/notes.md) |
-| 02 | Variables and core data types | No | | | | [notes](week02_data_types/notes.md) |
+| 02 | Variables and core data types | Yes |22/22 |3 |4 | [notes](week02_data_types/notes.md) |
 | 03 | Operators and expressions | No | | | | [notes](week03_operators/notes.md) |
 | 04 | Conditions and branching | No | | | | [notes](week04_conditions/notes.md) |
 | 05 | Loops and iteration | No | | | | [notes](week05_loops/notes.md) |

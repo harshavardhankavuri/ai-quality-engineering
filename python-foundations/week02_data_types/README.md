@@ -98,8 +98,8 @@ Answer aloud or in [notes.md](notes.md):
 
 ## Definition of done
 
-- [ ] All automated checks for this week pass
-- [ ] Each value uses a suitable type
-- [ ] Input is converted safely
-- [ ] At least 8 test inputs are recorded in `notes.md`
-- [ ] I can explain why `input()` returns a string
+- [x] All automated checks for this week pass
+- [x] Each value uses a suitable type
+- [x] Input is converted safely
+- [x] At least 8 test inputs are recorded in `notes.md`
+- [x] I can explain why `input()` returns a string

@@ -1,25 +1,47 @@
-"""Week 2 assignment: order calculator.
+"""Calculate an order total with discount applied before tax.
 
-Run it from the python-foundations folder:
+Run from the python-foundations folder:
     python week02_data_types/order_calculator.py
 """
-import math
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 
-# TODO 1: read item, quantity, unit price, discount % and tax % with input().
-item = input('Enter Item: ')
-quantity = input('Enter Quantity:')
-unit_price = input('Enter unit price:')
-discount = input('Enter discount:')
-tax = input('Enter tax:')
-# TODO 2: convert each value to a suitable type. Which should be int? float? str?
-quantity = int(quantity)
-unit_price = float(unit_price)
-discount = float(discount)
-tax = float(tax)
-# TODO 3: calculate subtotal, discount, tax and total (discount comes before tax).
-subtotal = quantity * unit_price;
-discount = subtotal * (discount/100)
-tax = (subtotal - discount) * (tax/100)
-# TODO 4: display every value with readable formatting.
-print(f"Item: {item} Quantity: {quantity} Unit Price: {unit_price} Discount:{discount:.2f} Tax:{tax} Sub Total: {subtotal}")
-# TODO 5: try at least 8 inputs and record them in notes.md.
+
+def calculate_total(quantity, unit_price, discount_percent, tax_percent):
+    """Return the order total rounded to two decimal places."""
+    subtotal = quantity * unit_price
+    discounted = subtotal * (Decimal("1") - discount_percent / Decimal("100"))
+    total = discounted * (Decimal("1") + tax_percent / Decimal("100"))
+    return total.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+
+def main():
+    item = input("Item: ").strip()
+    try:
+        quantity = int(input("Quantity: ").strip())
+        unit_price = Decimal(input("Unit price: ").strip())
+        discount_percent = Decimal(input("Discount (%): ").strip())
+        tax_percent = Decimal(input("Tax (%): ").strip())
+    except (ValueError, InvalidOperation):
+        print("Please enter a whole number for quantity and valid numbers for price and percentages.")
+        return
+
+    if quantity < 0 or unit_price < 0 or not Decimal("0") <= discount_percent <= Decimal("100") or tax_percent < 0:
+        print("Quantity, price and tax must be non-negative; discount must be between 0 and 100.")
+        return
+
+    subtotal = Decimal(quantity) * unit_price
+    discount_amount = subtotal * discount_percent / Decimal("100")
+    tax_amount = (subtotal - discount_amount) * tax_percent / Decimal("100")
+    total = calculate_total(quantity, unit_price, discount_percent, tax_percent)
+
+    print(f"Item: {item}")
+    print(f"Quantity: {quantity}")
+    print(f"Unit price: GBP {unit_price:,.2f}")
+    print(f"Subtotal: GBP {subtotal:,.2f}")
+    print(f"Discount: GBP {discount_amount:,.2f}")
+    print(f"Tax: GBP {tax_amount:,.2f}")
+    print(f"Total: GBP {total:,.2f}")
+
+
+if __name__ == "__main__":
+    main()
